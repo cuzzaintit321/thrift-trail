@@ -40,3 +40,7 @@ gh repo create thrift-trail --public --source=. --remote=origin --push
 Original proprietary material is reserved to Jason Paul Edwards. Commercial use, redistribution, resale and white-label licensing require prior written authorization and agreed licensing fees, except where existing licenses, applicable law or GitHub terms permit otherwise. Third-party materials retain their respective licenses.
 
 For pricing and licensing inquiries, visit [jasonpauledwards.com](https://jasonpauledwards.com/). See [LICENSE](LICENSE) for applicable terms.
+
+## automated validation
+
+[GitHub Actions workflow](https://github.com/cuzzaintit321/thrift-trail/actions/workflows/validate.yml) checks hTML and inline JavaScript syntax checks. Browser geolocation, external store lookup and local storage behavior require separate functional testing.
