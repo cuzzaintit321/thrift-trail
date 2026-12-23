@@ -2,7 +2,18 @@
 
 # Thrift Trail
 
+[![Automated checks](https://github.com/cuzzaintit321/thrift-trail/actions/workflows/validate.yml/badge.svg)](https://github.com/cuzzaintit321/thrift-trail/actions/workflows/validate.yml)
+
 A mobile-friendly thrift-store finder and resale notebook built with HTML, CSS, and JavaScript.
+
+## Engineering overview
+
+A mobile web utility that uses OpenStreetMap-based location lookup, local visit records and resale estimates. It calculates straight-line proximity; coverage, navigation and estimated resale profit depend on external mapping data and user-supplied information.
+
+**Source map**
+
+- [`index.html`](index.html) — Browser application.
+- [`assets`](assets) — Project imagery.
 
 ## Features
 - Find up to 10 mapped charity/secondhand stores within 50 km, sorted by straight-line distance.
