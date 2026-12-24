@@ -44,8 +44,8 @@ def validate():
     parser = PageParser()
     parser.feed(page.read_text(encoding="utf-8"))
 
-    config = json.loads((ROOT / "staticwebapp.config.json").read_text(encoding="utf-8"))
-    headers = config["globalHeaders"]
+    config = json.loads((ROOT / "security-policy.json").read_text(encoding="utf-8"))
+    headers = config["headers"]
     required = {
         "Content-Security-Policy",
         "X-Content-Type-Options",

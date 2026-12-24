@@ -12,7 +12,7 @@ A mobile-friendly thrift-store finder and resale notebook built with HTML, CSS, 
 - Open eBay shortcut (app handling depends on device/browser settings).
 
 ## Run
-No build or dependencies required. Run `python3 -m http.server 8000` in this folder and open http://localhost:8000. Deploy on HTTPS for device geolocation (localhost is also supported).
+No build or dependencies required. Run `python3 -m http.server 8000` in this folder and open http://localhost:8000. Use HTTPS for device geolocation (localhost is also supported). This application is intentionally undeployed.
 
 ## Data and privacy
 Location lookup requests go directly to https://overpass-api.de/api/interpreter. Coordinates are not saved by this app. OpenStreetMap coverage may be incomplete; results include mapped charity and secondhand shops and are not guaranteed to be the closest 10 actual thrift stores. Distances are not driving distances. Current store hours are not supplied.
